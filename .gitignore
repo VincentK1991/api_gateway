@@ -1,0 +1,13 @@
+# Private keys - DO NOT COMMIT
+keys/private.key
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
